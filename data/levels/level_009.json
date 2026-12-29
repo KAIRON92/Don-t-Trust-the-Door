@@ -1,0 +1,110 @@
+{
+  "level_id": 9,
+  "chapter_id": 1,
+  "pack_id": "pack_001",
+  "name": "Late Surprise",
+  "mechanic_note": "Safe route changes at exit; reverse briefly to lower path.",
+  "world_width": 1420,
+  "world_height": 720,
+  "timer_seconds": 30.4,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_009",
+  "exit_pos": [
+    1285,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 540,
+      "w": 380,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 990,
+      "y": 540,
+      "w": 430,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 600,
+      "y": 430,
+      "w": 180,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 459,
+      "y": 273,
+      "w": 162,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "w9",
+      "type": "rising_wall",
+      "x": 1040,
+      "y": 454,
+      "w": 46,
+      "h": 86,
+      "trigger": "always",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.0,
+      "reset_sec": 1.5,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "fb9",
+      "type": "falling_block",
+      "x": 680,
+      "y": 120,
+      "w": 80,
+      "h": 40,
+      "target_x": 680,
+      "target_y": 500,
+      "speed": 360,
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.2,
+      "reset_sec": 1.6,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [
+    [
+      570,
+      540
+    ]
+  ],
+  "difficulty": 1,
+  "reward_coins_first": 25,
+  "reward_coins_replay": 6,
+  "medal_gold_time": 9.8,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Safe route changes at exit; reverse briefly to lower path.",
+  "unlock_after_level": 8,
+  "certified_replay_path": []
+}

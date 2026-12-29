@@ -1,0 +1,137 @@
+{
+  "level_id": 90,
+  "chapter_id": 9,
+  "pack_id": "pack_001",
+  "name": "Nightmare Trial",
+  "mechanic_note": "Several learned blackout mechanics; visible EXIT throughout.",
+  "world_width": 1560,
+  "world_height": 720,
+  "timer_seconds": 25.7,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_090",
+  "exit_pos": [
+    1425,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 540,
+      "w": 500,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 1110,
+      "y": 540,
+      "w": 450,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 450,
+      "y": 270,
+      "w": 90,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "c90",
+      "type": "crusher",
+      "x": 330,
+      "y": 150,
+      "w": 68,
+      "h": 84,
+      "target_x": 330,
+      "target_y": 456,
+      "trigger": "always",
+      "telegraph_sec": 0.42,
+      "active_sec": 0.95,
+      "reset_sec": 1.4,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    },
+    {
+      "id": "cf90",
+      "type": "collapsing_floor",
+      "x": 420,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.42,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "lz90",
+      "type": "laser_beam",
+      "x": 670,
+      "y": 495,
+      "w": 240,
+      "h": 12,
+      "trigger": "always",
+      "telegraph_sec": 0.5,
+      "active_sec": 0.85,
+      "reset_sec": 1.4,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    },
+    {
+      "id": "p90",
+      "type": "projectile",
+      "x": 1460,
+      "y": 498,
+      "w": 24,
+      "h": 24,
+      "direction": -1,
+      "speed": 285,
+      "trigger": "always",
+      "telegraph_sec": 0.5,
+      "active_sec": 2.8,
+      "reset_sec": 1.6,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [
+    [
+      600,
+      540
+    ]
+  ],
+  "difficulty": 9,
+  "reward_coins_first": 90,
+  "reward_coins_replay": 14,
+  "medal_gold_time": 11.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.88,
+  "hint_text": "Several learned blackout mechanics; visible EXIT throughout.",
+  "unlock_after_level": 89,
+  "certified_replay_path": []
+}

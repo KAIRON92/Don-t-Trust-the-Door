@@ -1,0 +1,119 @@
+{
+  "level_id": 99,
+  "chapter_id": 10,
+  "pack_id": "pack_001",
+  "name": "Almost There",
+  "mechanic_note": "Tight multi-trap speed route plus final short delay.",
+  "world_width": 1420,
+  "world_height": 720,
+  "timer_seconds": 22.3,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_099",
+  "exit_pos": [
+    1285,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 540,
+      "w": 440,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 1055,
+      "y": 540,
+      "w": 365,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 369,
+      "y": 243,
+      "w": 162,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "at99a",
+      "type": "projectile",
+      "x": 1320,
+      "y": 498,
+      "w": 24,
+      "h": 24,
+      "direction": -1,
+      "speed": 285,
+      "trigger": "always",
+      "telegraph_sec": 0.5,
+      "active_sec": 2.8,
+      "reset_sec": 1.4,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    },
+    {
+      "id": "at99b",
+      "type": "collapsing_floor",
+      "x": 420,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.42,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "at99c",
+      "type": "rising_wall",
+      "x": 1110,
+      "y": 444,
+      "w": 46,
+      "h": 96,
+      "trigger": "on_approach_exit",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 0.95,
+      "reset_sec": 1.5,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [
+    [
+      600,
+      540
+    ]
+  ],
+  "difficulty": 10,
+  "reward_coins_first": 70,
+  "reward_coins_replay": 15,
+  "medal_gold_time": 10.5,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Tight multi-trap speed route plus final short delay.",
+  "unlock_after_level": 98,
+  "certified_replay_path": []
+}

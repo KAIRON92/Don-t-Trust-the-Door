@@ -1,0 +1,121 @@
+{
+  "level_id": 29,
+  "chapter_id": 3,
+  "pack_id": "pack_001",
+  "name": "Dungeon Flip",
+  "mechanic_note": "Directional platforms reverse after switch; use alternate path.",
+  "world_width": 1420,
+  "world_height": 720,
+  "timer_seconds": 30.0,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_029",
+  "exit_pos": [
+    1285,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 400,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 820,
+      "y": 540,
+      "w": 600,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 470,
+      "y": 475,
+      "w": 180,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 690,
+      "y": 480,
+      "w": 130,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "sw29",
+      "type": "switch_plate",
+      "x": 300,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g29"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "m29",
+      "type": "moving_platform",
+      "x": 415,
+      "y": 515,
+      "w": 150,
+      "h": 22,
+      "target_x": 670,
+      "target_y": 495,
+      "speed": 105,
+      "trigger": "always",
+      "style": "default",
+      "dy": 0,
+      "loops": true,
+      "telegraph_sec": 0.25,
+      "active_sec": 1.0,
+      "reset_sec": 1.0,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "g29",
+      "type": "exit_gate",
+      "x": 1060,
+      "y": 430,
+      "w": 26,
+      "h": 110,
+      "trigger": "on_switch",
+      "trigger_id": "sw29",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.0,
+      "reset_sec": 0.5,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [
+    [
+      880,
+      540
+    ]
+  ],
+  "difficulty": 3,
+  "reward_coins_first": 35,
+  "reward_coins_replay": 8,
+  "medal_gold_time": 10.5,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Directional platforms reverse after switch; use alternate path.",
+  "unlock_after_level": 28,
+  "certified_replay_path": []
+}

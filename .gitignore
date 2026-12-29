@@ -1,0 +1,33 @@
+# Godot 4 cache & local editor files
+.godot/
+.import/
+*.translation
+export.cfg
+*.tmp
+
+# Builds & signing (never commit binaries or secrets)
+build/
+dist/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+secrets/
+.env
+.env.*
+
+# IDE / OS / personal paths
+.vscode/
+.idea/
+*.log
+*.bak
+Thumbs.db
+.DS_Store
+Desktop.ini
+android/build/
+local.properties
+*.user

@@ -1,0 +1,93 @@
+{
+  "level_id": 58,
+  "chapter_id": 6,
+  "pack_id": "pack_001",
+  "name": "Frequency",
+  "mechanic_note": "Fast pulse and moving platform; wait at safe marker.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 24.5,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_058",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 840,
+      "y": 540,
+      "w": 440,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 580,
+      "y": 508,
+      "w": 120,
+      "h": 18,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "fr58",
+      "type": "moving_platform",
+      "x": 445,
+      "y": 510,
+      "w": 145,
+      "h": 22,
+      "target_x": 695,
+      "target_y": 485,
+      "speed": 105,
+      "trigger": "always",
+      "style": "default",
+      "dy": 0,
+      "loops": true,
+      "telegraph_sec": 0.25,
+      "active_sec": 1.0,
+      "reset_sec": 1.0,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "lz58",
+      "type": "laser_beam",
+      "x": 620,
+      "y": 420,
+      "w": 180,
+      "h": 12,
+      "trigger": "always",
+      "telegraph_sec": 0.5,
+      "active_sec": 0.75,
+      "reset_sec": 1.5,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 6,
+  "reward_coins_first": 50,
+  "reward_coins_replay": 11,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Fast pulse and moving platform; wait at safe marker.",
+  "unlock_after_level": 57,
+  "certified_replay_path": []
+}

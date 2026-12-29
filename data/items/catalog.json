@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "id": "revive",
+      "name": "Revive Charge",
+      "effect": "Resume at the last safe checkpoint with brief grace protection.",
+      "duration": "1.2s grace",
+      "coin_cost": 80,
+      "play_product_id": "pack_revive_5",
+      "pack_qty": 5
+    },
+    {
+      "id": "shield",
+      "name": "Guard Shell",
+      "effect": "Absorbs one trap impact (does not prevent pit fall or timer expiry).",
+      "duration": "Until hit",
+      "coin_cost": 65,
+      "play_product_id": "pack_shield_5",
+      "pack_qty": 5
+    },
+    {
+      "id": "slow_time",
+      "name": "Tempo Pulse",
+      "effect": "Slows traps to 45% speed for clean timing observation.",
+      "duration": "3.0s",
+      "coin_cost": 70,
+      "play_product_id": "",
+      "pack_qty": 1
+    },
+    {
+      "id": "hint",
+      "name": "Trigger Ping",
+      "effect": "Highlights hidden trigger zones and fragile floor seams.",
+      "duration": "4.5s",
+      "coin_cost": 50,
+      "play_product_id": "",
+      "pack_qty": 1
+    }
+  ],
+  "skins": [
+    {
+      "id": "classic_teal",
+      "name": "Lab Teal Scarf",
+      "effect": "Default signature scarf accent.",
+      "accent_color": "#2FA69B",
+      "coin_cost": 0,
+      "play_product_id": ""
+    },
+    {
+      "id": "amber_drift",
+      "name": "Signal Amber",
+      "effect": "Cosmetic scarf accent color.",
+      "accent_color": "#D86F45",
+      "coin_cost": 150,
+      "play_product_id": ""
+    },
+    {
+      "id": "mint_signal",
+      "name": "Exit Mint",
+      "effect": "Cosmetic scarf accent color.",
+      "accent_color": "#6EDB56",
+      "coin_cost": 180,
+      "play_product_id": ""
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian Edge",
+      "effect": "Deep slate cosmetic scarf accent.",
+      "accent_color": "#5C687C",
+      "coin_cost": 220,
+      "play_product_id": "skin_obsidian"
+    },
+    {
+      "id": "crimson",
+      "name": "Trap Crimson",
+      "effect": "Bold red cosmetic scarf accent.",
+      "accent_color": "#D94A4A",
+      "coin_cost": 240,
+      "play_product_id": "skin_crimson"
+    }
+  ]
+}

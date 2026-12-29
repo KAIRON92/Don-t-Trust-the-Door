@@ -1,0 +1,81 @@
+{
+  "level_id": 56,
+  "chapter_id": 6,
+  "pack_id": "pack_001",
+  "name": "False Light",
+  "mechanic_note": "Decoy portal flickers; EXIT sign points true route.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 24.3,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_056",
+  "exit_pos": [
+    1100,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 740,
+      "y": 430,
+      "w": 190,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "fl56",
+      "type": "decoy_door",
+      "x": 515,
+      "y": 446,
+      "w": 50,
+      "h": 94,
+      "label_text": "EXlT",
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "lz56",
+      "type": "laser_beam",
+      "x": 760,
+      "y": 495,
+      "w": 220,
+      "h": 12,
+      "trigger": "always",
+      "telegraph_sec": 0.55,
+      "active_sec": 0.8,
+      "reset_sec": 1.5,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 6,
+  "reward_coins_first": 50,
+  "reward_coins_replay": 11,
+  "medal_gold_time": 9.2,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Decoy portal flickers; EXIT sign points true route.",
+  "unlock_after_level": 55,
+  "certified_replay_path": []
+}

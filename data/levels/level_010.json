@@ -1,0 +1,137 @@
+{
+  "level_id": 10,
+  "chapter_id": 1,
+  "pack_id": "pack_001",
+  "name": "Lab Exam",
+  "mechanic_note": "Combine wall, floor and falling block with a clear timed route.",
+  "world_width": 1560,
+  "world_height": 720,
+  "timer_seconds": 34.5,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_010",
+  "exit_pos": [
+    1425,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 380,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 475,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 990,
+      "y": 540,
+      "w": 570,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 620,
+      "y": 440,
+      "w": 160,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "w10",
+      "type": "rising_wall",
+      "x": 300,
+      "y": 468,
+      "w": 44,
+      "h": 72,
+      "trigger": "on_proximity",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.1,
+      "reset_sec": 1.4,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "cf10",
+      "type": "collapsing_floor",
+      "x": 380,
+      "y": 540,
+      "w": 95,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "fb10",
+      "type": "falling_block",
+      "x": 720,
+      "y": 120,
+      "w": 86,
+      "h": 40,
+      "target_x": 720,
+      "target_y": 500,
+      "speed": 360,
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.2,
+      "reset_sec": 1.6,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    },
+    {
+      "id": "p10",
+      "type": "projectile",
+      "x": 1420,
+      "y": 498,
+      "w": 24,
+      "h": 24,
+      "direction": -1,
+      "speed": 270,
+      "trigger": "always",
+      "telegraph_sec": 0.55,
+      "active_sec": 3.0,
+      "reset_sec": 1.6,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [
+    [
+      540,
+      540
+    ]
+  ],
+  "difficulty": 1,
+  "reward_coins_first": 50,
+  "reward_coins_replay": 6,
+  "medal_gold_time": 11.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Combine wall, floor and falling block with a clear timed route.",
+  "unlock_after_level": 9,
+  "certified_replay_path": []
+}

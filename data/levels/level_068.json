@@ -1,0 +1,94 @@
+{
+  "level_id": 68,
+  "chapter_id": 7,
+  "pack_id": "pack_001",
+  "name": "Crosswind",
+  "mechanic_note": "Alternating gust plus moving ledge; time impulse.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 23.4,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_068",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 400,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 500,
+      "y": 540,
+      "w": 360,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 960,
+      "y": 540,
+      "w": 320,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "cw68",
+      "type": "wind_zone",
+      "x": 350,
+      "y": 250,
+      "w": 420,
+      "h": 270,
+      "direction": -1,
+      "speed": 105,
+      "trigger": "always",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.35,
+      "reset_sec": 1.75,
+      "loops": true,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "m68",
+      "type": "moving_platform",
+      "x": 680,
+      "y": 455,
+      "w": 120,
+      "h": 22,
+      "target_x": 810,
+      "target_y": 455,
+      "speed": 100,
+      "trigger": "always",
+      "style": "default",
+      "dy": 0,
+      "loops": true,
+      "telegraph_sec": 0.25,
+      "active_sec": 1.0,
+      "reset_sec": 1.0,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 7,
+  "reward_coins_first": 55,
+  "reward_coins_replay": 12,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Alternating gust plus moving ledge; time impulse.",
+  "unlock_after_level": 67,
+  "certified_replay_path": []
+}

@@ -1,0 +1,82 @@
+{
+  "level_id": 82,
+  "chapter_id": 9,
+  "pack_id": "pack_001",
+  "name": "Flash Floor",
+  "mechanic_note": "Floor appears/disappears with rhythm; outline safe ledges.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 21.2,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_082",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 360,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 820,
+      "y": 540,
+      "w": 460,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "ff82a",
+      "type": "vanishing_platform",
+      "x": 390,
+      "y": 505,
+      "w": 165,
+      "h": 22,
+      "trigger": "always",
+      "telegraph_sec": 0.35,
+      "active_sec": 2.3,
+      "reset_sec": 0.85,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "ff82b",
+      "type": "vanishing_platform",
+      "x": 605,
+      "y": 485,
+      "w": 165,
+      "h": 22,
+      "trigger": "always",
+      "telegraph_sec": 0.35,
+      "active_sec": 2.3,
+      "reset_sec": 0.85,
+      "cycle_offset": 1.0,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 9,
+  "reward_coins_first": 65,
+  "reward_coins_replay": 14,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.56,
+  "hint_text": "Floor appears/disappears with rhythm; outline safe ledges.",
+  "unlock_after_level": 81,
+  "certified_replay_path": []
+}

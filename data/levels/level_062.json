@@ -1,0 +1,89 @@
+{
+  "level_id": 62,
+  "chapter_id": 7,
+  "pack_id": "pack_001",
+  "name": "Crumbling Edge",
+  "mechanic_note": "Edge breaks after body contact; jump early.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 23.4,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_062",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 380,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 480,
+      "y": 540,
+      "w": 320,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 900,
+      "y": 540,
+      "w": 380,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "ce62a",
+      "type": "collapsing_floor",
+      "x": 380,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.38,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "ce62b",
+      "type": "collapsing_floor",
+      "x": 800,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.38,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 7,
+  "reward_coins_first": 55,
+  "reward_coins_replay": 12,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Edge breaks after body contact; jump early.",
+  "unlock_after_level": 61,
+  "certified_replay_path": []
+}

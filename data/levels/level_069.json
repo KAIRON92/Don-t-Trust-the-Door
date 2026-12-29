@@ -1,0 +1,79 @@
+{
+  "level_id": 69,
+  "chapter_id": 7,
+  "pack_id": "pack_001",
+  "name": "False Summit",
+  "mechanic_note": "Upper path dead end; visual clue points lower exit.",
+  "world_width": 1420,
+  "world_height": 720,
+  "timer_seconds": 22.0,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_069",
+  "exit_pos": [
+    1285,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 620,
+      "y": 415,
+      "w": 220,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 900,
+      "y": 350,
+      "w": 210,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 519,
+      "y": 273,
+      "w": 162,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "fs69",
+      "type": "decoy_door",
+      "x": 985,
+      "y": 256,
+      "w": 50,
+      "h": 94,
+      "label_text": "EX!T",
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 7,
+  "reward_coins_first": 55,
+  "reward_coins_replay": 12,
+  "medal_gold_time": 9.1,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Upper path dead end; visual clue points lower exit.",
+  "unlock_after_level": 68,
+  "certified_replay_path": []
+}

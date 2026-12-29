@@ -1,0 +1,79 @@
+{
+  "level_id": 44,
+  "chapter_id": 5,
+  "pack_id": "pack_001",
+  "name": "Snow Drop",
+  "mechanic_note": "Overhead snow chunk falls by proximity; pause then cross.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 25.6,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_044",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "sd44a",
+      "type": "falling_block",
+      "x": 440,
+      "y": 110,
+      "w": 92,
+      "h": 38,
+      "target_x": 440,
+      "target_y": 502,
+      "speed": 360,
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.2,
+      "reset_sec": 1.6,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    },
+    {
+      "id": "sd44b",
+      "type": "falling_block",
+      "x": 780,
+      "y": 110,
+      "w": 92,
+      "h": 38,
+      "target_x": 780,
+      "target_y": 502,
+      "speed": 360,
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.2,
+      "reset_sec": 1.6,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 5,
+  "reward_coins_first": 45,
+  "reward_coins_replay": 10,
+  "medal_gold_time": 9.4,
+  "friction_mult": 0.28,
+  "blackout_level": 0.0,
+  "hint_text": "Overhead snow chunk falls by proximity; pause then cross.",
+  "unlock_after_level": 43,
+  "certified_replay_path": []
+}

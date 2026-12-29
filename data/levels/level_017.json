@@ -1,0 +1,100 @@
+{
+  "level_id": 17,
+  "chapter_id": 2,
+  "pack_id": "pack_001",
+  "name": "Pressure Pipe",
+  "mechanic_note": "Switch opens upper gate and activates tunnel projectile; use alcove.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 30.7,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_017",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 470,
+      "y": 445,
+      "w": 160,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "sw17",
+      "type": "switch_plate",
+      "x": 360,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g17"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "p17",
+      "type": "projectile",
+      "x": 1180,
+      "y": 498,
+      "w": 24,
+      "h": 24,
+      "direction": -1,
+      "speed": 260,
+      "trigger": "always",
+      "telegraph_sec": 0.55,
+      "active_sec": 2.8,
+      "reset_sec": 1.6,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    },
+    {
+      "id": "g17",
+      "type": "exit_gate",
+      "x": 980,
+      "y": 430,
+      "w": 26,
+      "h": 110,
+      "trigger": "on_switch",
+      "trigger_id": "sw17",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.0,
+      "reset_sec": 0.5,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 2,
+  "reward_coins_first": 30,
+  "reward_coins_replay": 7,
+  "medal_gold_time": 10.1,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Switch opens upper gate and activates tunnel projectile; use alcove.",
+  "unlock_after_level": 16,
+  "certified_replay_path": []
+}

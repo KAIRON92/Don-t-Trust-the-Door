@@ -1,0 +1,126 @@
+{
+  "level_id": 80,
+  "chapter_id": 8,
+  "pack_id": "pack_001",
+  "name": "Vault Escape",
+  "mechanic_note": "Compound timing, switch reversal and final door mechanism.",
+  "world_width": 1560,
+  "world_height": 720,
+  "timer_seconds": 26.8,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_080",
+  "exit_pos": [
+    1425,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 540,
+      "w": 500,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 1110,
+      "y": 540,
+      "w": 450,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "sw80",
+      "type": "switch_plate",
+      "x": 300,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g80"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "cf80",
+      "type": "collapsing_floor",
+      "x": 420,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.42,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "lz80",
+      "type": "laser_beam",
+      "x": 650,
+      "y": 495,
+      "w": 260,
+      "h": 12,
+      "trigger": "always",
+      "telegraph_sec": 0.5,
+      "active_sec": 0.85,
+      "reset_sec": 1.45,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    },
+    {
+      "id": "g80",
+      "type": "exit_gate",
+      "x": 1240,
+      "y": 430,
+      "w": 26,
+      "h": 110,
+      "trigger": "on_switch",
+      "trigger_id": "sw80",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.0,
+      "reset_sec": 0.5,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [
+    [
+      600,
+      540
+    ]
+  ],
+  "difficulty": 8,
+  "reward_coins_first": 85,
+  "reward_coins_replay": 13,
+  "medal_gold_time": 11.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Compound timing, switch reversal and final door mechanism.",
+  "unlock_after_level": 79,
+  "certified_replay_path": []
+}

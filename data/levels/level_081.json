@@ -1,0 +1,73 @@
+{
+  "level_id": 81,
+  "chapter_id": 9,
+  "pack_id": "pack_001",
+  "name": "Dim Start",
+  "mechanic_note": "Low light with clear silhouettes; no invisible essential route.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 19.4,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_081",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 480,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 575,
+      "y": 540,
+      "w": 705,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 531,
+      "y": 297,
+      "w": 108,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "rw81",
+      "type": "rising_wall",
+      "x": 820,
+      "y": 464,
+      "w": 46,
+      "h": 76,
+      "trigger": "on_proximity",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.0,
+      "reset_sec": 1.5,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 9,
+  "reward_coins_first": 65,
+  "reward_coins_replay": 14,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.52,
+  "hint_text": "Low light with clear silhouettes; no invisible essential route.",
+  "unlock_after_level": 80,
+  "certified_replay_path": []
+}

@@ -1,0 +1,72 @@
+{
+  "level_id": 28,
+  "chapter_id": 3,
+  "pack_id": "pack_001",
+  "name": "Bait Door",
+  "mechanic_note": "Decoy passage with visible incorrect marking; true exit above.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 25.7,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_028",
+  "exit_pos": [
+    1080,
+    405
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 740,
+      "y": 465,
+      "w": 180,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 950,
+      "y": 405,
+      "w": 220,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "dec28",
+      "type": "decoy_door",
+      "x": 1015,
+      "y": 446,
+      "w": 50,
+      "h": 94,
+      "label_text": "EX!T",
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 3,
+  "reward_coins_first": 35,
+  "reward_coins_replay": 8,
+  "medal_gold_time": 8.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Decoy passage with visible incorrect marking; true exit above.",
+  "unlock_after_level": 27,
+  "certified_replay_path": []
+}

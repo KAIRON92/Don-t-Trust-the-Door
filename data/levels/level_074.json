@@ -1,0 +1,66 @@
+{
+  "level_id": 74,
+  "chapter_id": 8,
+  "pack_id": "pack_001",
+  "name": "Vault Beam",
+  "mechanic_note": "Beam cue is subtle but legible; use raised platform.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 20.5,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_074",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 560,
+      "y": 440,
+      "w": 180,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "vb74",
+      "type": "laser_beam",
+      "x": 350,
+      "y": 495,
+      "w": 360,
+      "h": 12,
+      "trigger": "always",
+      "telegraph_sec": 0.55,
+      "active_sec": 0.85,
+      "reset_sec": 1.5,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 8,
+  "reward_coins_first": 60,
+  "reward_coins_replay": 13,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Beam cue is subtle but legible; use raised platform.",
+  "unlock_after_level": 73,
+  "certified_replay_path": []
+}

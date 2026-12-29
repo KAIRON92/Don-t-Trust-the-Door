@@ -1,0 +1,82 @@
+{
+  "level_id": 15,
+  "chapter_id": 2,
+  "pack_id": "pack_001",
+  "name": "Close Call",
+  "mechanic_note": "Sliding gates alternate; wait at marked safe pocket.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 28.9,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_015",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 285,
+      "y": 255,
+      "w": 90,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "sg15a",
+      "type": "rising_wall",
+      "x": 430,
+      "y": 432,
+      "w": 44,
+      "h": 108,
+      "trigger": "always",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "sg15b",
+      "type": "rising_wall",
+      "x": 760,
+      "y": 432,
+      "w": 44,
+      "h": 108,
+      "trigger": "always",
+      "trigger_id": "",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 2,
+  "reward_coins_first": 30,
+  "reward_coins_replay": 7,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Sliding gates alternate; wait at marked safe pocket.",
+  "unlock_after_level": 14,
+  "certified_replay_path": []
+}

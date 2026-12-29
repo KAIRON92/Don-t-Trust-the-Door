@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="36" fill="#F2F0EC"/>
+  <rect x="0" y="142" width="192" height="50" fill="#8C8A85"/>
+  <rect x="0" y="142" width="192" height="6" fill="#A4A29D"/>
+  <!-- Exit Door -->
+  <rect x="114" y="64" width="44" height="78" fill="#4E8E1E"/>
+  <rect x="119" y="69" width="34" height="73" fill="#B9F23C"/>
+  <!-- Minimalist rising wall -->
+  <rect x="86" y="100" width="18" height="42" fill="#74726E"/>
+  <!-- Player Silhouette -->
+  <rect x="44" y="96" width="14" height="14" fill="#232326"/>
+  <polygon points="46,112 56,112 59,128 43,128" fill="#232326"/>
+  <line x1="46" y1="128" x2="42" y2="142" stroke="#232326" stroke-width="5" stroke-linecap="square"/>
+  <line x1="56" y1="128" x2="62" y2="142" stroke="#232326" stroke-width="5" stroke-linecap="square"/>
+  <!-- Teal Scarf -->
+  <path d="M46,112 Q32,110 22,117 Q33,118 46,116 Z" fill="#2FA69B"/>
+</svg>

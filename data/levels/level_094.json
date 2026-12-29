@@ -1,0 +1,82 @@
+{
+  "level_id": 94,
+  "chapter_id": 10,
+  "pack_id": "pack_001",
+  "name": "Echo Wall",
+  "mechanic_note": "Cross two wall triggers in correct order; alternate route.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 20.1,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_094",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 445,
+      "w": 160,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "ew94a",
+      "type": "rising_wall",
+      "x": 390,
+      "y": 454,
+      "w": 46,
+      "h": 86,
+      "trigger": "on_pass_back",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "ew94b",
+      "type": "rising_wall",
+      "x": 820,
+      "y": 454,
+      "w": 46,
+      "h": 86,
+      "trigger": "on_proximity",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 10,
+  "reward_coins_first": 70,
+  "reward_coins_replay": 15,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Cross two wall triggers in correct order; alternate route.",
+  "unlock_after_level": 93,
+  "certified_replay_path": []
+}

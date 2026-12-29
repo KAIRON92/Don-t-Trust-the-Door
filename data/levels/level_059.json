@@ -1,0 +1,121 @@
+{
+  "level_id": 59,
+  "chapter_id": 6,
+  "pack_id": "pack_001",
+  "name": "Overload",
+  "mechanic_note": "Three switches change route; avoid blocked dead end.",
+  "world_width": 1420,
+  "world_height": 720,
+  "timer_seconds": 28.5,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_059",
+  "exit_pos": [
+    1285,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 445,
+      "w": 160,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "sw59a",
+      "type": "switch_plate",
+      "x": 310,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g59"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "sw59b",
+      "type": "switch_plate",
+      "x": 600,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g59"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "sw59c",
+      "type": "switch_plate",
+      "x": 860,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g59"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "g59",
+      "type": "exit_gate",
+      "x": 1080,
+      "y": 430,
+      "w": 26,
+      "h": 110,
+      "trigger": "on_switch",
+      "trigger_id": "sw59c",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.0,
+      "reset_sec": 0.5,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [
+    [
+      600,
+      540
+    ]
+  ],
+  "difficulty": 6,
+  "reward_coins_first": 50,
+  "reward_coins_replay": 11,
+  "medal_gold_time": 11.2,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Three switches change route; avoid blocked dead end.",
+  "unlock_after_level": 58,
+  "certified_replay_path": []
+}

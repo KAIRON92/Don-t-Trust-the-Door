@@ -1,0 +1,68 @@
+{
+  "level_id": 8,
+  "chapter_id": 1,
+  "pack_id": "pack_001",
+  "name": "Door Dash",
+  "mechanic_note": "Projectile from wall after crossing; jump over telegraphed line.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 28.2,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_008",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 460,
+      "y": 440,
+      "w": 150,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "p8",
+      "type": "projectile",
+      "x": 1180,
+      "y": 498,
+      "w": 24,
+      "h": 24,
+      "direction": -1,
+      "speed": 280,
+      "trigger": "always",
+      "telegraph_sec": 0.55,
+      "active_sec": 2.8,
+      "reset_sec": 1.5,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 1,
+  "reward_coins_first": 25,
+  "reward_coins_replay": 6,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Projectile from wall after crossing; jump over telegraphed line.",
+  "unlock_after_level": 7,
+  "certified_replay_path": []
+}

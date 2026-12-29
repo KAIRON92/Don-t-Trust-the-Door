@@ -1,0 +1,79 @@
+{
+  "level_id": 83,
+  "chapter_id": 9,
+  "pack_id": "pack_001",
+  "name": "Shadow Gate",
+  "mechanic_note": "Gate telegraph uses motion cue, not color alone.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 21.2,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_083",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "sg83a",
+      "type": "crusher",
+      "x": 460,
+      "y": 150,
+      "w": 68,
+      "h": 84,
+      "target_x": 460,
+      "target_y": 456,
+      "trigger": "always",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    },
+    {
+      "id": "sg83b",
+      "type": "crusher",
+      "x": 760,
+      "y": 150,
+      "w": 68,
+      "h": 84,
+      "target_x": 760,
+      "target_y": 456,
+      "trigger": "always",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "cycle_offset": 1.1,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 9,
+  "reward_coins_first": 65,
+  "reward_coins_replay": 14,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.6,
+  "hint_text": "Gate telegraph uses motion cue, not color alone.",
+  "unlock_after_level": 82,
+  "certified_replay_path": []
+}

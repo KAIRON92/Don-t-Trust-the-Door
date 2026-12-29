@@ -1,0 +1,106 @@
+{
+  "level_id": 7,
+  "chapter_id": 1,
+  "pack_id": "pack_001",
+  "name": "The Switch",
+  "mechanic_note": "Press floor switch opens gate but lifts block; jump to upper route.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 31.8,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_007",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 465,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 555,
+      "y": 540,
+      "w": 725,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 455,
+      "y": 290,
+      "w": 205,
+      "h": 26,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "sw7",
+      "type": "switch_plate",
+      "x": 590,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g7",
+        "lift7"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "lift7",
+      "type": "rising_wall",
+      "x": 655,
+      "y": 464,
+      "w": 76,
+      "h": 76,
+      "trigger": "on_switch",
+      "trigger_id": "sw7",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.4,
+      "reset_sec": 1.2,
+      "loops": false,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "g7",
+      "type": "exit_gate",
+      "x": 990,
+      "y": 430,
+      "w": 26,
+      "h": 110,
+      "trigger": "on_switch",
+      "trigger_id": "sw7",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.0,
+      "reset_sec": 0.5,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 1,
+  "reward_coins_first": 25,
+  "reward_coins_replay": 6,
+  "medal_gold_time": 10.1,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Press floor switch opens gate but lifts block; jump to upper route.",
+  "unlock_after_level": 6,
+  "certified_replay_path": []
+}

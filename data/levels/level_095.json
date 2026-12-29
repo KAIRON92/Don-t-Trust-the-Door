@@ -1,0 +1,98 @@
+{
+  "level_id": 95,
+  "chapter_id": 10,
+  "pack_id": "pack_001",
+  "name": "Vanishing Route",
+  "mechanic_note": "Platforms fade after crossing; forward route remains.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 21.9,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_095",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 370,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 895,
+      "y": 540,
+      "w": 385,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "vr95a",
+      "type": "collapsing_floor",
+      "x": 370,
+      "y": 526,
+      "w": 170,
+      "h": 28,
+      "trigger": "on_step",
+      "telegraph_sec": 0.62,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "vr95b",
+      "type": "collapsing_floor",
+      "x": 550,
+      "y": 514,
+      "w": 170,
+      "h": 28,
+      "trigger": "on_step",
+      "telegraph_sec": 0.62,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "vr95c",
+      "type": "collapsing_floor",
+      "x": 730,
+      "y": 526,
+      "w": 165,
+      "h": 28,
+      "trigger": "on_step",
+      "telegraph_sec": 0.62,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 10,
+  "reward_coins_first": 70,
+  "reward_coins_replay": 15,
+  "medal_gold_time": 10.1,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Platforms fade after crossing; forward route remains.",
+  "unlock_after_level": 94,
+  "certified_replay_path": []
+}

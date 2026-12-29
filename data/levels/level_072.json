@@ -1,0 +1,91 @@
+{
+  "level_id": 72,
+  "chapter_id": 8,
+  "pack_id": "pack_001",
+  "name": "Stealth Trigger",
+  "mechanic_note": "Two proximity traps activate in sequence; choose safe pocket.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 22.3,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_072",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 445,
+      "w": 150,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 252,
+      "y": 264,
+      "w": 126,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "st72a",
+      "type": "rising_wall",
+      "x": 390,
+      "y": 462,
+      "w": 46,
+      "h": 78,
+      "trigger": "on_proximity",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "st72b",
+      "type": "falling_block",
+      "x": 750,
+      "y": 120,
+      "w": 86,
+      "h": 40,
+      "target_x": 750,
+      "target_y": 500,
+      "speed": 360,
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.2,
+      "reset_sec": 1.6,
+      "loops": true,
+      "solid": true,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 8,
+  "reward_coins_first": 60,
+  "reward_coins_replay": 13,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Two proximity traps activate in sequence; choose safe pocket.",
+  "unlock_after_level": 71,
+  "certified_replay_path": []
+}

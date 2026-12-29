@@ -1,0 +1,80 @@
+{
+  "level_id": 6,
+  "chapter_id": 1,
+  "pack_id": "pack_001",
+  "name": "Don't Rush",
+  "mechanic_note": "Timer pressure and delayed rising gate; wait once.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 28.2,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_006",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 520,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 610,
+      "y": 540,
+      "w": 670,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 490,
+      "y": 320,
+      "w": 240,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 366,
+      "y": 282,
+      "w": 108,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "gate6",
+      "type": "rising_wall",
+      "x": 830,
+      "y": 435,
+      "w": 44,
+      "h": 105,
+      "trigger": "always",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.1,
+      "reset_sec": 1.5,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 1,
+  "reward_coins_first": 25,
+  "reward_coins_replay": 6,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Timer pressure and delayed rising gate; wait once.",
+  "unlock_after_level": 5,
+  "certified_replay_path": []
+}

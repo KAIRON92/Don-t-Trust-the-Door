@@ -1,0 +1,89 @@
+{
+  "level_id": 75,
+  "chapter_id": 8,
+  "pack_id": "pack_001",
+  "name": "Weight Trap",
+  "mechanic_note": "Piston based on pressure duration; quick jump or alternate.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 22.3,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_075",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 430,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 525,
+      "y": 540,
+      "w": 755,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 345,
+      "y": 255,
+      "w": 90,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "wt75",
+      "type": "rising_wall",
+      "x": 660,
+      "y": 454,
+      "w": 56,
+      "h": 86,
+      "trigger": "always",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 0.95,
+      "reset_sec": 1.45,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "cf75",
+      "type": "collapsing_floor",
+      "x": 430,
+      "y": 540,
+      "w": 95,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.45,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 8,
+  "reward_coins_first": 60,
+  "reward_coins_replay": 13,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Piston based on pressure duration; quick jump or alternate.",
+  "unlock_after_level": 74,
+  "certified_replay_path": []
+}

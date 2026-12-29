@@ -1,0 +1,77 @@
+{
+  "level_id": 43,
+  "chapter_id": 5,
+  "pack_id": "pack_001",
+  "name": "Frozen Lift",
+  "mechanic_note": "Platform slides when stepped on; jump off before edge.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 23.8,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_043",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 830,
+      "y": 540,
+      "w": 450,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 560,
+      "y": 512,
+      "w": 130,
+      "h": 18,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "fl43",
+      "type": "moving_platform",
+      "x": 435,
+      "y": 515,
+      "w": 150,
+      "h": 22,
+      "target_x": 675,
+      "target_y": 515,
+      "speed": 110,
+      "trigger": "always",
+      "style": "default",
+      "dy": 0,
+      "loops": true,
+      "telegraph_sec": 0.25,
+      "active_sec": 1.0,
+      "reset_sec": 1.0,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 5,
+  "reward_coins_first": 45,
+  "reward_coins_replay": 10,
+  "medal_gold_time": 8.7,
+  "friction_mult": 0.28,
+  "blackout_level": 0.0,
+  "hint_text": "Platform slides when stepped on; jump off before edge.",
+  "unlock_after_level": 42,
+  "certified_replay_path": []
+}

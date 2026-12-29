@@ -1,0 +1,1002 @@
+[
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 1,
+		"name": "First Step",
+		"solve_time_sec": 3.67,
+		"strategy": "direct",
+		"timer_seconds": 28.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 2,
+		"name": "False Calm",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 28.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 3,
+		"name": "Ceiling Check",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 28.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 4,
+		"name": "Step Back",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 28.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 5,
+		"name": "Thin Bridge",
+		"solve_time_sec": 3.4,
+		"strategy": "delay_0.4",
+		"timer_seconds": 30.0,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 6,
+		"name": "Don't Rush",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 28.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 7,
+		"name": "The Switch",
+		"solve_time_sec": 3.97,
+		"strategy": "direct",
+		"timer_seconds": 31.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 8,
+		"name": "Door Dash",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 28.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 9,
+		"name": "Late Surprise",
+		"solve_time_sec": 4.4,
+		"strategy": "direct",
+		"timer_seconds": 30.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 1,
+		"character": "runner",
+		"level_id": 10,
+		"name": "Lab Exam",
+		"solve_time_sec": 4.8,
+		"strategy": "direct",
+		"timer_seconds": 34.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 11,
+		"name": "Low Ceiling",
+		"solve_time_sec": 3.4,
+		"strategy": "delay_1.2",
+		"timer_seconds": 27.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 12,
+		"name": "Tunnel Pulse",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 28.9,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 13,
+		"name": "Rolling Trouble",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 27.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 14,
+		"name": "One-Way",
+		"solve_time_sec": 3.68,
+		"strategy": "direct",
+		"timer_seconds": 27.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 15,
+		"name": "Close Call",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 28.9,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 16,
+		"name": "Underpass",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 27.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 17,
+		"name": "Pressure Pipe",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 30.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 18,
+		"name": "Reverse Run",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 28.9,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 19,
+		"name": "Twin Crush",
+		"solve_time_sec": 3.88,
+		"strategy": "direct",
+		"timer_seconds": 29.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 2,
+		"character": "runner",
+		"level_id": 20,
+		"name": "Tunnel Trial",
+		"solve_time_sec": 4.37,
+		"strategy": "direct",
+		"timer_seconds": 33.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 21,
+		"name": "Loose Stone",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 29.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 22,
+		"name": "Chain Lift",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 26.0,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 23,
+		"name": "Wall Teeth",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 27.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 24,
+		"name": "Latch Trick",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 27.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 25,
+		"name": "Hidden Pit",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 27.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 26,
+		"name": "Pendulum",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 27.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 27,
+		"name": "Staircase",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 29.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 28,
+		"name": "Bait Door",
+		"solve_time_sec": 3.37,
+		"strategy": "delay_0.4",
+		"timer_seconds": 25.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 29,
+		"name": "Dungeon Flip",
+		"solve_time_sec": 3.88,
+		"strategy": "direct",
+		"timer_seconds": 30.0,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 3,
+		"character": "runner",
+		"level_id": 30,
+		"name": "Vault Keeper",
+		"solve_time_sec": 4.37,
+		"strategy": "delay_1.2",
+		"timer_seconds": 32.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 31,
+		"name": "Conveyor Shift",
+		"solve_time_sec": 3.57,
+		"strategy": "direct",
+		"timer_seconds": 26.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 32,
+		"name": "Lift Logic",
+		"solve_time_sec": 3.88,
+		"strategy": "delay_2.0",
+		"timer_seconds": 26.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 33,
+		"name": "Laser Line",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 26.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 34,
+		"name": "Floor Press",
+		"solve_time_sec": 4.17,
+		"strategy": "direct",
+		"timer_seconds": 26.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 35,
+		"name": "Drop Zone",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 26.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 36,
+		"name": "Switch Relay",
+		"solve_time_sec": 3.63,
+		"strategy": "hop_0.5",
+		"timer_seconds": 28.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 37,
+		"name": "Rotating Gate",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 24.9,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 38,
+		"name": "Counterweight",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 26.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 39,
+		"name": "Machine Maze",
+		"solve_time_sec": 4.2,
+		"strategy": "direct",
+		"timer_seconds": 27.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 4,
+		"character": "runner",
+		"level_id": 40,
+		"name": "Factory Alarm",
+		"solve_time_sec": 4.45,
+		"strategy": "direct",
+		"timer_seconds": 29.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 41,
+		"name": "Slippery Start",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 23.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 42,
+		"name": "Ice Break",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 27.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 43,
+		"name": "Frozen Lift",
+		"solve_time_sec": 3.58,
+		"strategy": "direct",
+		"timer_seconds": 23.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 44,
+		"name": "Snow Drop",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 25.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 45,
+		"name": "Glaze",
+		"solve_time_sec": 3.82,
+		"strategy": "direct",
+		"timer_seconds": 23.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 46,
+		"name": "Cold Corridor",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 25.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 47,
+		"name": "Frozen Bridge",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 27.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 48,
+		"name": "Slush Switch",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 25.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 49,
+		"name": "Frost Rush",
+		"solve_time_sec": 4.03,
+		"strategy": "direct",
+		"timer_seconds": 26.0,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 5,
+		"character": "runner",
+		"level_id": 50,
+		"name": "Ice Trial",
+		"solve_time_sec": 4.52,
+		"strategy": "direct",
+		"timer_seconds": 28.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 51,
+		"name": "Signal Red",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 24.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 52,
+		"name": "Pulse Walk",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 24.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 53,
+		"name": "Mirror Switch",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 26.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 54,
+		"name": "Neon Drop",
+		"solve_time_sec": 3.4,
+		"strategy": "delay_0.4",
+		"timer_seconds": 26.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 55,
+		"name": "Phase Window",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 22.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 56,
+		"name": "False Light",
+		"solve_time_sec": 3.78,
+		"strategy": "delay_0.4",
+		"timer_seconds": 24.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 57,
+		"name": "Circuit Loop",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 22.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 58,
+		"name": "Frequency",
+		"solve_time_sec": 3.4,
+		"strategy": "delay_1.2",
+		"timer_seconds": 24.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 59,
+		"name": "Overload",
+		"solve_time_sec": 3.88,
+		"strategy": "direct",
+		"timer_seconds": 28.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 6,
+		"character": "runner",
+		"level_id": 60,
+		"name": "Circuit Test",
+		"solve_time_sec": 4.48,
+		"strategy": "direct",
+		"timer_seconds": 27.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 61,
+		"name": "High Road",
+		"solve_time_sec": 3.35,
+		"strategy": "direct",
+		"timer_seconds": 19.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 62,
+		"name": "Crumbling Edge",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 23.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 63,
+		"name": "Wind Gap",
+		"solve_time_sec": 4.13,
+		"strategy": "direct",
+		"timer_seconds": 21.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 64,
+		"name": "Lift Away",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 21.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 65,
+		"name": "Sky Bridge",
+		"solve_time_sec": 3.47,
+		"strategy": "direct",
+		"timer_seconds": 23.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 66,
+		"name": "Falling Slab",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 21.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 67,
+		"name": "Overhang",
+		"solve_time_sec": 3.63,
+		"strategy": "direct",
+		"timer_seconds": 21.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 68,
+		"name": "Crosswind",
+		"solve_time_sec": 4.28,
+		"strategy": "direct",
+		"timer_seconds": 23.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 69,
+		"name": "False Summit",
+		"solve_time_sec": 3.88,
+		"strategy": "direct",
+		"timer_seconds": 22.0,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 7,
+		"character": "runner",
+		"level_id": 70,
+		"name": "Height Master",
+		"solve_time_sec": 5.52,
+		"strategy": "direct",
+		"timer_seconds": 24.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 71,
+		"name": "Quiet Door",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 20.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 72,
+		"name": "Stealth Trigger",
+		"solve_time_sec": 3.68,
+		"strategy": "direct",
+		"timer_seconds": 22.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 73,
+		"name": "Locked Passage",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 22.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 74,
+		"name": "Vault Beam",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 20.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 75,
+		"name": "Weight Trap",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 22.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 76,
+		"name": "Hall of Mirrors",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 22.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 77,
+		"name": "Echo",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 22.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 78,
+		"name": "Silent Lift",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 20.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 79,
+		"name": "Double Bluff",
+		"solve_time_sec": 3.88,
+		"strategy": "direct",
+		"timer_seconds": 22.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 8,
+		"character": "runner",
+		"level_id": 80,
+		"name": "Vault Escape",
+		"solve_time_sec": 4.37,
+		"strategy": "delay_1.2",
+		"timer_seconds": 26.8,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 81,
+		"name": "Dim Start",
+		"solve_time_sec": 3.67,
+		"strategy": "direct",
+		"timer_seconds": 19.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 82,
+		"name": "Flash Floor",
+		"solve_time_sec": 3.4,
+		"strategy": "delay_0.4",
+		"timer_seconds": 21.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 83,
+		"name": "Shadow Gate",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 21.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 84,
+		"name": "Dark Corridor",
+		"solve_time_sec": 3.63,
+		"strategy": "direct",
+		"timer_seconds": 21.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 85,
+		"name": "Blackout Switch",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 23.0,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 86,
+		"name": "Thin Light",
+		"solve_time_sec": 3.4,
+		"strategy": "delay_2.0",
+		"timer_seconds": 19.4,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 87,
+		"name": "Last Lamp",
+		"solve_time_sec": 3.4,
+		"strategy": "delay_1.2",
+		"timer_seconds": 21.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 88,
+		"name": "Pulse Puzzle",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 21.2,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 89,
+		"name": "Near Exit",
+		"solve_time_sec": 3.88,
+		"strategy": "direct",
+		"timer_seconds": 21.6,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 9,
+		"character": "runner",
+		"level_id": 90,
+		"name": "Nightmare Trial",
+		"solve_time_sec": 4.37,
+		"strategy": "delay_0.4",
+		"timer_seconds": 25.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 91,
+		"name": "Empty Room",
+		"solve_time_sec": 3.72,
+		"strategy": "direct",
+		"timer_seconds": 18.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 92,
+		"name": "Unstable Gap",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 20.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 93,
+		"name": "Time Lock",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 20.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 94,
+		"name": "Echo Wall",
+		"solve_time_sec": 3.72,
+		"strategy": "direct",
+		"timer_seconds": 20.1,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 95,
+		"name": "Vanishing Route",
+		"solve_time_sec": 3.55,
+		"strategy": "direct",
+		"timer_seconds": 21.9,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 96,
+		"name": "Final Switches",
+		"solve_time_sec": 3.4,
+		"strategy": "direct",
+		"timer_seconds": 23.7,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 97,
+		"name": "Door Swap",
+		"solve_time_sec": 4.42,
+		"strategy": "direct",
+		"timer_seconds": 19.9,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 98,
+		"name": "Trap Chain",
+		"solve_time_sec": 3.65,
+		"strategy": "delay_1.2",
+		"timer_seconds": 25.5,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 99,
+		"name": "Almost There",
+		"solve_time_sec": 3.88,
+		"strategy": "direct",
+		"timer_seconds": 22.3,
+		"unassisted": true
+	},
+	{
+		"chapter_id": 10,
+		"character": "runner",
+		"level_id": 100,
+		"name": "Don't Trust the Door",
+		"solve_time_sec": 4.77,
+		"strategy": "delay_1.2",
+		"timer_seconds": 30.2,
+		"unassisted": true
+	}
+]

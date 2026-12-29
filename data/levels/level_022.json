@@ -1,0 +1,77 @@
+{
+  "level_id": 22,
+  "chapter_id": 3,
+  "pack_id": "pack_001",
+  "name": "Chain Lift",
+  "mechanic_note": "Moving platform descends after activation; ride upward.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 26.0,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_022",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 410,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 790,
+      "y": 540,
+      "w": 490,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 520,
+      "y": 440,
+      "w": 110,
+      "h": 20,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "m22",
+      "type": "moving_platform",
+      "x": 430,
+      "y": 490,
+      "w": 115,
+      "h": 22,
+      "target_x": 640,
+      "target_y": 410,
+      "speed": 105,
+      "trigger": "always",
+      "style": "default",
+      "dy": 0,
+      "loops": true,
+      "telegraph_sec": 0.25,
+      "active_sec": 1.0,
+      "reset_sec": 1.0,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 3,
+  "reward_coins_first": 35,
+  "reward_coins_replay": 8,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Moving platform descends after activation; ride upward.",
+  "unlock_after_level": 21,
+  "certified_replay_path": []
+}

@@ -1,0 +1,106 @@
+{
+  "level_id": 70,
+  "chapter_id": 7,
+  "pack_id": "pack_001",
+  "name": "Height Master",
+  "mechanic_note": "Three platform and wind timing challenges.",
+  "world_width": 1560,
+  "world_height": 720,
+  "timer_seconds": 24.3,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_070",
+  "exit_pos": [
+    1425,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 390,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 470,
+      "y": 480,
+      "w": 160,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 700,
+      "y": 540,
+      "w": 360,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 1160,
+      "y": 540,
+      "w": 400,
+      "h": 260,
+      "suspended": false
+    }
+  ],
+  "traps": [
+    {
+      "id": "w70",
+      "type": "wind_zone",
+      "x": 340,
+      "y": 240,
+      "w": 380,
+      "h": 280,
+      "direction": -1,
+      "speed": 95,
+      "trigger": "always",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.3,
+      "reset_sec": 1.8,
+      "loops": true,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "m70",
+      "type": "moving_platform",
+      "x": 880,
+      "y": 505,
+      "w": 125,
+      "h": 22,
+      "target_x": 1030,
+      "target_y": 465,
+      "speed": 110,
+      "trigger": "always",
+      "style": "default",
+      "dy": 0,
+      "loops": true,
+      "telegraph_sec": 0.25,
+      "active_sec": 1.0,
+      "reset_sec": 1.0,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [
+    [
+      760,
+      540
+    ]
+  ],
+  "difficulty": 7,
+  "reward_coins_first": 80,
+  "reward_coins_replay": 12,
+  "medal_gold_time": 10.3,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Three platform and wind timing challenges.",
+  "unlock_after_level": 69,
+  "certified_replay_path": []
+}

@@ -1,0 +1,105 @@
+{
+  "level_id": 21,
+  "chapter_id": 3,
+  "pack_id": "pack_001",
+  "name": "Loose Stone",
+  "mechanic_note": "Cracked stone falls after landing; jump onward quickly.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 29.6,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_021",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 340,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 680,
+      "y": 540,
+      "w": 600,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 471,
+      "y": 297,
+      "w": 108,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "cs21a",
+      "type": "collapsing_floor",
+      "x": 340,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.4,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "cs21b",
+      "type": "collapsing_floor",
+      "x": 460,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.4,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "cs21c",
+      "type": "collapsing_floor",
+      "x": 580,
+      "y": 540,
+      "w": 100,
+      "h": 38,
+      "trigger": "on_step",
+      "telegraph_sec": 0.4,
+      "active_sec": 1.0,
+      "reset_sec": 2.4,
+      "hits_to_break": 1,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 3,
+  "reward_coins_first": 35,
+  "reward_coins_replay": 8,
+  "medal_gold_time": 10.1,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Cracked stone falls after landing; jump onward quickly.",
+  "unlock_after_level": 20,
+  "certified_replay_path": []
+}

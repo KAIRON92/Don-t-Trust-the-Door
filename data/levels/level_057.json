@@ -1,0 +1,80 @@
+{
+  "level_id": 57,
+  "chapter_id": 6,
+  "pack_id": "pack_001",
+  "name": "Circuit Loop",
+  "mechanic_note": "Movement triggers behind-player gate, return via upper lane.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 22.7,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_057",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 460,
+      "y": 445,
+      "w": 220,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 740,
+      "y": 405,
+      "w": 180,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 507,
+      "y": 249,
+      "w": 126,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "cl57",
+      "type": "rising_wall",
+      "x": 620,
+      "y": 458,
+      "w": 44,
+      "h": 82,
+      "trigger": "on_pass_back",
+      "trigger_id": "",
+      "telegraph_sec": 0.28,
+      "active_sec": 1.0,
+      "reset_sec": 1.4,
+      "loops": true,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 6,
+  "reward_coins_first": 50,
+  "reward_coins_replay": 11,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Movement triggers behind-player gate, return via upper lane.",
+  "unlock_after_level": 56,
+  "certified_replay_path": []
+}

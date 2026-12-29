@@ -1,0 +1,100 @@
+{
+  "level_id": 87,
+  "chapter_id": 9,
+  "pack_id": "pack_001",
+  "name": "Last Lamp",
+  "mechanic_note": "Moving platform shadows reveal hazard movement.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 21.2,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_087",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 410,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 830,
+      "y": 540,
+      "w": 450,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 560,
+      "y": 508,
+      "w": 140,
+      "h": 18,
+      "suspended": false
+    },
+    {
+      "x": 357,
+      "y": 279,
+      "w": 126,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "ll87",
+      "type": "moving_platform",
+      "x": 430,
+      "y": 512,
+      "w": 145,
+      "h": 22,
+      "target_x": 680,
+      "target_y": 492,
+      "speed": 105,
+      "trigger": "always",
+      "style": "default",
+      "dy": 0,
+      "loops": true,
+      "telegraph_sec": 0.25,
+      "active_sec": 1.0,
+      "reset_sec": 1.0,
+      "solid": true,
+      "lethal": false
+    },
+    {
+      "id": "pd87",
+      "type": "pendulum",
+      "x": 630,
+      "y": 175,
+      "w": 36,
+      "h": 245,
+      "speed": 185,
+      "trigger": "always",
+      "loops": true,
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 9,
+  "reward_coins_first": 65,
+  "reward_coins_replay": 14,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.76,
+  "hint_text": "Moving platform shadows reveal hazard movement.",
+  "unlock_after_level": 86,
+  "certified_replay_path": []
+}

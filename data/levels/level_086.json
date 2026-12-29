@@ -1,0 +1,80 @@
+{
+  "level_id": 86,
+  "chapter_id": 9,
+  "pack_id": "pack_001",
+  "name": "Thin Light",
+  "mechanic_note": "Narrow lit platform path; time moving beam.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 19.4,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_086",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 380,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 860,
+      "y": 540,
+      "w": 420,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 470,
+      "y": 495,
+      "w": 140,
+      "h": 20,
+      "suspended": true
+    },
+    {
+      "x": 660,
+      "y": 480,
+      "w": 140,
+      "h": 20,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "tl86",
+      "type": "laser_beam",
+      "x": 440,
+      "y": 435,
+      "w": 380,
+      "h": 12,
+      "trigger": "always",
+      "telegraph_sec": 0.5,
+      "active_sec": 0.85,
+      "reset_sec": 1.5,
+      "cycle_offset": 0.0,
+      "loops": true,
+      "solid": false,
+      "lethal": true
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 9,
+  "reward_coins_first": 65,
+  "reward_coins_replay": 14,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.72,
+  "hint_text": "Narrow lit platform path; time moving beam.",
+  "unlock_after_level": 85,
+  "certified_replay_path": []
+}

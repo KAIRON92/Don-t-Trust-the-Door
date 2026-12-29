@@ -1,0 +1,80 @@
+{
+  "level_id": 76,
+  "chapter_id": 8,
+  "pack_id": "pack_001",
+  "name": "Hall of Mirrors",
+  "mechanic_note": "Identical corridor motifs but visible true EXIT; solve sign clue.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 22.3,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_076",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 600,
+      "y": 435,
+      "w": 180,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "hm76a",
+      "type": "decoy_door",
+      "x": 435,
+      "y": 446,
+      "w": 50,
+      "h": 94,
+      "label_text": "EX!T",
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "hm76b",
+      "type": "decoy_door",
+      "x": 755,
+      "y": 446,
+      "w": 50,
+      "h": 94,
+      "label_text": "EXlT",
+      "trigger": "on_proximity",
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 8,
+  "reward_coins_first": 60,
+  "reward_coins_replay": 13,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Identical corridor motifs but visible true EXIT; solve sign clue.",
+  "unlock_after_level": 75,
+  "certified_replay_path": []
+}

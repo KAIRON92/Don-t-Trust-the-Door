@@ -1,0 +1,66 @@
+{
+  "level_id": 37,
+  "chapter_id": 4,
+  "pack_id": "pack_001",
+  "name": "Rotating Gate",
+  "mechanic_note": "Gate rotates into corridor with opening; pass at right angle.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 24.9,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_037",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 560,
+      "y": 440,
+      "w": 160,
+      "h": 22,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "rg37",
+      "type": "rotating_gate",
+      "x": 450,
+      "y": 410,
+      "w": 18,
+      "h": 120,
+      "speed": 150,
+      "trigger": "always",
+      "loops": true,
+      "solid": true,
+      "lethal": false,
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 4,
+  "reward_coins_first": 40,
+  "reward_coins_replay": 9,
+  "medal_gold_time": 8.7,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Gate rotates into corridor with opening; pass at right angle.",
+  "unlock_after_level": 36,
+  "certified_replay_path": []
+}

@@ -1,0 +1,89 @@
+{
+  "level_id": 24,
+  "chapter_id": 3,
+  "pack_id": "pack_001",
+  "name": "Latch Trick",
+  "mechanic_note": "Switch releases descending slab; access shortcut after delay.",
+  "world_width": 1280,
+  "world_height": 720,
+  "timer_seconds": 27.8,
+  "ready_countdown": 0.0,
+  "spawn_point": [
+    140,
+    540
+  ],
+  "exit_id": "exit_024",
+  "exit_pos": [
+    1145,
+    540
+  ],
+  "exit_starts_locked": false,
+  "exit_unlock_switch": "",
+  "platforms": [
+    {
+      "x": 0,
+      "y": 540,
+      "w": 1280,
+      "h": 260,
+      "suspended": false
+    },
+    {
+      "x": 540,
+      "y": 440,
+      "w": 180,
+      "h": 22,
+      "suspended": true
+    },
+    {
+      "x": 204,
+      "y": 288,
+      "w": 162,
+      "h": 18,
+      "suspended": true
+    }
+  ],
+  "traps": [
+    {
+      "id": "sw24",
+      "type": "switch_plate",
+      "x": 420,
+      "y": 532,
+      "w": 58,
+      "h": 8,
+      "trigger": "on_step",
+      "targets": [
+        "g24"
+      ],
+      "telegraph_sec": 0.0,
+      "active_sec": 1.0,
+      "reset_sec": 0.0,
+      "solid": false,
+      "lethal": false
+    },
+    {
+      "id": "g24",
+      "type": "exit_gate",
+      "x": 940,
+      "y": 430,
+      "w": 26,
+      "h": 110,
+      "trigger": "on_switch",
+      "trigger_id": "sw24",
+      "telegraph_sec": 0.2,
+      "active_sec": 1.0,
+      "reset_sec": 0.5,
+      "solid": true,
+      "lethal": false
+    }
+  ],
+  "checkpoints": [],
+  "difficulty": 3,
+  "reward_coins_first": 35,
+  "reward_coins_replay": 8,
+  "medal_gold_time": 9.4,
+  "friction_mult": 1.0,
+  "blackout_level": 0.0,
+  "hint_text": "Switch releases descending slab; access shortcut after delay.",
+  "unlock_after_level": 23,
+  "certified_replay_path": []
+}
